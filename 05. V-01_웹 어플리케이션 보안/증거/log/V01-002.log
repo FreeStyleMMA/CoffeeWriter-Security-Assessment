@@ -1,0 +1,148 @@
+------------test01----------------
+
+2026-12-15T07:47:31.438Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-19] o.s.security.web.FilterChainProxy        : Securing POST /api/recipe/write
+2026-12-15T07:47:31.439Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-19] o.s.security.web.FilterChainProxy        : Secured POST /api/recipe/write
+2026-12-15T07:47:31.442Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.SQL                        : 
+    select
+        m1_0.id,
+        m1_0.email,
+        m1_0.member_id,
+        m1_0.nickname,
+        m1_0.password,
+        m1_0.role 
+    from
+        member m1_0 
+    where
+        m1_0.member_id=?
+Hibernate: 
+    select
+        m1_0.id,
+        m1_0.email,
+        m1_0.member_id,
+        m1_0.nickname,
+        m1_0.password,
+        m1_0.role 
+    from
+        member m1_0 
+    where
+        m1_0.member_id=?
+2026-12-15T07:47:31.442Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (1:VARCHAR) <- [testuser]
+2026-12-15T07:47:31.444Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.SQL                        : 
+    select
+        b1_0.id,
+        b1_0.coffee_origin_id,
+        b1_0.created_at,
+        b1_0.description,
+        b1_0.name,
+        b1_0.nick_name,
+        b1_0.origin_country,
+        b1_0.origin_region,
+        b1_0.roast_date,
+        b1_0.roast_level,
+        b1_0.roastery_id,
+        b1_0.updated_at,
+        b1_0.verification_status 
+    from
+        bean b1_0 
+    where
+        b1_0.id=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.coffee_origin_id,
+        b1_0.created_at,
+        b1_0.description,
+        b1_0.name,
+        b1_0.nick_name,
+        b1_0.origin_country,
+        b1_0.origin_region,
+        b1_0.roast_date,
+        b1_0.roast_level,
+        b1_0.roastery_id,
+        b1_0.updated_at,
+        b1_0.verification_status 
+    from
+        bean b1_0 
+    where
+        b1_0.id=?
+2026-12-15T07:47:31.444Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [7]
+2026-12-15T07:47:31.446Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.SQL                        : 
+    insert 
+    into
+        recipe
+        (bean_id, created_at, dose, ebr, espresso_output, extract_second, grinding_size, member_id, note, rating, temperature) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        recipe
+        (bean_id, created_at, dose, ebr, espresso_output, extract_second, grinding_size, member_id, note, rating, temperature) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-12-15T07:47:31.447Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [7]
+2026-12-15T07:47:31.447Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-12-15T07:47:31.446461389]
+2026-12-15T07:47:31.447Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (3:FLOAT) <- [11.0]
+2026-12-15T07:47:31.447Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (4:FLOAT) <- [1.0]
+2026-12-15T07:47:31.447Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (5:FLOAT) <- [11.0]
+2026-12-15T07:47:31.448Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (6:INTEGER) <- [11]
+2026-12-15T07:47:31.448Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (7:FLOAT) <- [11.0]
+2026-12-15T07:47:31.448Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (8:BIGINT) <- [11]
+2026-12-15T07:47:31.448Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (9:VARCHAR) <- [<img src=x onerror=alert(1)>]
+2026-12-15T07:47:31.449Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (10:INTEGER) <- [5]
+2026-12-15T07:47:31.449Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-19] org.hibernate.orm.jdbc.bind              : binding parameter (11:FLOAT) <- [11.0]
+
+
+
+
+------------test02----------------
+
+2026-12-15T07:58:15.598Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-13] o.s.security.web.FilterChainProxy        : Securing POST /api/beans
+2026-12-15T07:58:15.598Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-13] o.s.security.web.FilterChainProxy        : Secured POST /api/beans
+2026-12-15T07:58:15.601Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.SQL                        : 
+    select
+        r1_0.id,
+        r1_0.discription,
+        r1_0.location,
+        r1_0.name 
+    from
+        roastery r1_0 
+    where
+        r1_0.id=?
+Hibernate: 
+    select
+        r1_0.id,
+        r1_0.discription,
+        r1_0.location,
+        r1_0.name 
+    from
+        roastery r1_0 
+    where
+        r1_0.id=?
+2026-12-15T07:58:15.602Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [3]
+2026-12-15T07:58:15.606Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.SQL                        : 
+    insert 
+    into
+        bean
+        (coffee_origin_id, created_at, description, name, nick_name, origin_country, origin_region, roast_date, roast_level, roastery_id, updated_at, verification_status) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        bean
+        (coffee_origin_id, created_at, description, name, nick_name, origin_country, origin_region, roast_date, roast_level, roastery_id, updated_at, verification_status) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+2026-12-15T07:58:15.607Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (1:BIGINT) <- [null]
+2026-12-15T07:58:15.607Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (2:TIMESTAMP) <- [2026-12-15T07:58:15.605834077]
+2026-12-15T07:58:15.607Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (3:VARCHAR) <- [<img src=x onerror=alert(1)>]
+2026-12-15T07:58:15.607Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (4:VARCHAR) <- [<img src=x onerror=alert(1)>]
+2026-12-15T07:58:15.607Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (5:VARCHAR) <- [<img src=x onerror=alert(1)>]
+2026-12-15T07:58:15.608Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (6:VARCHAR) <- [null]
+2026-12-15T07:58:15.608Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (7:VARCHAR) <- [null]
+2026-12-15T07:58:15.608Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (8:DATE) <- [2026-12-14]
+2026-12-15T07:58:15.608Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (9:VARCHAR) <- [<img src=x onerror=alert(1)>]
+2026-12-15T07:58:15.609Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (10:BIGINT) <- [3]
+2026-12-15T07:58:15.609Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (11:TIMESTAMP) <- [2026-12-15T07:58:15.605834077]
+2026-12-15T07:58:15.609Z TRACE 1 --- [coffeewriter-api] [io-8080-exec-13] org.hibernate.orm.jdbc.bind              : binding parameter (12:VARCHAR) <- [UNVERIFIED]

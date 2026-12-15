@@ -1,0 +1,95 @@
+------------test01----------------
+
+
+[Request]
+GET /api/beans?keyword=<script>alert(111)</script> HTTP/1.1
+
+Host: 13.210.152.239
+
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0
+
+Accept: application/json, text/plain, */*
+
+Accept-Language: en-US,en;q=0.9
+
+Accept-Encoding: gzip, deflate, br
+
+Connection: keep-alive
+
+Referer: http://13.210.152.239/beans
+
+Cookie: accessToken=eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxMSIsInRlc3R1c2VyIjoxNzk3MzE0Njc5MTk3LCJ0ZXN0dXNlcjEiOjE3OTczMTQ2NzkxOTcsInJvbGUiOiJST0xFX1VTRVIiLCJpYXQiOjE3OTczMTQ2NzksImV4cCI6MTc5NzMxODI3OX0.OOwtBTdGcIgMSFIXRwOWB6xfXYWKjZ3ItVqppRGH8nvNWB5K8jT1hbzk34Jddfk4K4rJKsxclhx8sM-1dxxLsg
+
+Priority: u=0
+
+Content-Length: 1
+
+
+
+
+[Response]
+
+HTTP/1.1 400 
+
+Server: nginx/1.31.6
+
+Date: Tue, 15 Dec 2026 06:13:18 GMT
+
+Content-Type: text/html;charset=utf-8
+
+Content-Length: 435
+
+Connection: keep-alive
+
+Content-Language: en
+
+
+
+<!doctype html><html lang="en"><head><title>HTTP Status 400 – Bad Request</title><style type="text/css">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-color:#525D76;} h1 {font-size:22px;} h2 {font-size:16px;} h3 {font-size:14px;} p {font-size:12px;} a {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 400 – Bad Request</h1></body></html>
+
+
+
+
+------------test02----------------
+
+[Request]
+GET /api/beans?keyword=<script>alert(111)</script> HTTP/1.1
+
+Host: 13.210.152.239
+
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0
+
+Accept: application/json, text/plain, */*
+
+Accept-Language: en-US,en;q=0.9
+
+Accept-Encoding: gzip, deflate, br
+
+Connection: keep-alive
+
+Referer: http://13.210.152.239/beans
+
+Cookie: accessToken=eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxMSIsInRlc3R1c2VyIjoxNzk3MzE0Njc5MTk3LCJ0ZXN0dXNlcjEiOjE3OTczMTQ2NzkxOTcsInJvbGUiOiJST0xFX1VTRVIiLCJpYXQiOjE3OTczMTQ2NzksImV4cCI6MTc5NzMxODI3OX0.OOwtBTdGcIgMSFIXRwOWB6xfXYWKjZ3ItVqppRGH8nvNWB5K8jT1hbzk34Jddfk4K4rJKsxclhx8sM-1dxxLsg
+
+Priority: u=0
+
+[Response]
+HTTP/1.1 400 
+
+Server: nginx/1.31.6
+
+Date: Tue, 15 Dec 2026 06:57:19 GMT
+
+Content-Type: text/html;charset=utf-8
+
+Content-Length: 435
+
+Connection: keep-alive
+
+Content-Language: en
+
+
+
+<!doctype html><html lang="en"><head><title>HTTP Status 400 – Bad Request</title><style type="text/css">body {font-family:Tahoma,Arial,sans-serif;} h1, h2, h3, b {color:white;background-color:#525D76;} h1 {font-size:22px;} h2 {font-size:16px;} h3 {font-size:14px;} p {font-size:12px;} a {color:black;} .line {height:1px;background-color:#525D76;border:none;}</style></head><body><h1>HTTP Status 400 – Bad Request</h1></body></html>
+
+

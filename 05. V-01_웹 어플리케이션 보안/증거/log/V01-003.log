@@ -1,0 +1,3 @@
+2026-12-15T11:20:22.902Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-16] o.s.security.web.FilterChainProxy        : Securing POST /api/recipe/write
+2026-12-15T11:23:39.026Z DEBUG 1 --- [coffeewriter-api] [nio-8080-exec-5] o.s.security.web.FilterChainProxy        : Securing POST /api/recipe/write
+2026-12-15T11:24:26.374Z DEBUG 1 --- [coffeewriter-api] [io-8080-exec-12] o.s.security.web.FilterChainProxy        : Securing POST /api/recipe/write
