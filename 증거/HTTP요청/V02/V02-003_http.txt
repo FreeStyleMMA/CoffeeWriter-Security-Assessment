@@ -1,0 +1,63 @@
+[REQUEST]
+GET /api/recipe HTTP/1.1
+
+Host: 13.210.152.239
+
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0
+
+Accept: application/json, text/plain, */*
+
+Accept-Language: en-US,en;q=0.9
+
+Accept-Encoding: gzip, deflate, br
+
+Referer: http://13.210.152.239/recipe/espresso
+
+Connection: keep-alive
+
+Cookie: accessToken=eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxMSIsInRlc3R1c2VyIjoxNzk3ODE4MTU1ODAwLCJ0ZXN0dXNlcjEiOjE3OTc4MTgxNTU4MDAsInJvbGUiOiJST0xFX1VTRVIiLCJpYXQiOjE3OTc4MTgxNTUsImV4cCI6MTc5NzgyMTc1NX0.9_sf2TWlDNlQd8ha0krwTFVvucTlZ5As053qhgmypUxYRzU_KpRmZ5OeRWLMYWaGn8nyQwtoUSqHRbuXJei123
+
+
+
+
+[RESPONSE]
+
+HTTP/1.1 403 
+
+Server: nginx
+
+Date: Mon, 21 Dec 2026 01:57:13 GMT
+
+Content-Type: application/json;charset=UTF-8
+
+Connection: keep-alive
+
+Vary: Origin
+
+Vary: Access-Control-Request-Method
+
+Vary: Access-Control-Request-Headers
+
+X-Content-Type-Options: nosniff
+
+X-XSS-Protection: 0
+
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+
+Pragma: no-cache
+
+Expires: 0
+
+X-Frame-Options: DENY
+
+Content-Security-Policy: frame-ancestors 'none';
+
+Referrer-Policy: strict-origin-when-cross-origin
+
+Permissions-Policy: microphone=()
+
+Content-Length: 99
+
+
+
+{"timestamp":"2026-12-21T01:57:13.750+00:00","status":403,"error":"Forbidden","path":"/api/recipe"}
